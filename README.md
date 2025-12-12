@@ -1,85 +1,72 @@
-# 🌐 Portfolio – Mr.NGOUNOU BEUKAM WILL RANDOLF
+# 🚀 Portfolio – Will Ngounou
+### Data Analyst Junior & IT Support Specialist
 
-Bienvenue sur mon portfolio GitHub.  
-Je suis **Will Ngounou**, jeune informaticien et **Data Analyst Junior**, spécialisé en **analyse de données** et en **support IT**.  
-Mon approche est double : faire parler les données pour éclairer les décisions stratégiques, tout en garantissant une infrastructure informatique robuste et sécurisée.
-Bien que profil Junior, je m'appuie sur une solide expérience terrain (freelance et stages) et une formation continue certifiante (Google, IBM, Coursera). Je suis reconnu pour mon calme sous pression et ma capacité à vulgariser la technique.
-Ce portfolio illustre mes projets, mes compétences et mes engagements professionnels et bénévoles.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/will-ngounou-93599a242)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:will.ngounou@gmail.com)
 
----
+> **"Faire parler les données pour éclairer les décisions stratégiques."**
 
-## 📂 Projets
-- **ZeroPlus – Calculatrice éducative (MIT App Inventor)**  
-  ➝ Application mobile simple et professionnelle, intégrant un logo et une interface harmonieuse.  
-  [Lien vers le projet](#)
-
-- **Wireframe To-Do List (HTML Export)**  
-  ➝ Conception interactive avec documentation claire et test utilisateur.  
-  [Lien vers le projet](#)
-
-- **Analyse de données Power BI & Excel**  
-  ➝ Dashboards interactifs et reporting avancé.  
-  [Lien vers le projet](#)
+Bienvenue ! Je suis **Will Ngounou**, un professionnel hybride combinant l'analyse de données et l'infrastructure IT. Mon approche consiste à garantir la fiabilité des systèmes (Support IT) pour ensuite exploiter les données qu'ils génèrent (Data Analysis). Calme sous pression, je traduis la complexité technique en solutions business claires.
 
 ---
 
-## 🎓 Formations Professionnelles & Certifications
-- **Business Analysis & Process Management (Coursera)** – mars 2025  
-- **Prompt Engineering & IA (Coursera)** – février 2025  
-- **Administration des systèmes Linux (Coursera)** – février 2025  
-- **Analyses de données avec Tableurs (Coursera)** – février 2025  
-- **Data Analysis avec Python & Power BI** – Douala  
-- **Digital Orange Center** – décembre 2024  
+## 🛠️ Stack Technique
+
+| Domaine | Outils & Compétences |
+| :--- | :--- |
+| **Data Analysis** | ![Power Bi](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white) SQL |
+| **IT & SysAdmin** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) Cisco (ITIL), Dépannage Hardware/Software |
+| **Soft Skills** | Storytelling, Gestion d'équipe, Vulgarisation technique |
 
 ---
-## 🎓 Formations Académique
-- **DEUG en Informatique ~ Système d'aide à la décision (Université de Douala ~ Faculté des Sciences)** – Juin 2024
-- **Licence Technique en Informatique (IUT de Douala)** – En Cour
+
+## 📂 Projets Clés (Portfolio)
+
+### 1. 📊 Analyse de données Power BI & Reporting (Projet Phare)
+*Analyse, visualisation et aide à la décision.*
+- **Objectif :** Transformer des données brutes en dashboard interactif pour le suivi des performances.
+- **Outils :** Power BI, Excel, Power Query.
+- **Résultat :** Création de tableaux de bord permettant une prise de décision rapide basées sur les KPIs.
+> [Voir le Dashboard](#) *(Lien vers ton fichier PDF ou image)*
+
+### 2. 📱 ZeroPlus – Calculatrice Éducative
+*Développement mobile & UI/UX.*
+- **Techno :** MIT App Inventor.
+- **Focus :** Création d'une interface utilisateur intuitive et implémentation d'une logique algorithmique robuste.
+> [Voir le code/démo](#)
+
 ---
 
 ## 💼 Expériences Professionnelles
-- **Responsable Commerciale et d'Equipe de Terrain – Delys Foods, Afrik Foods & Global Travel**  
-  ➝ Développement de la stratégie commerciale, Gestion de l'equipe , analyse du marché, Collaboration interservices.
-- **Data Analyst – Cabinets d’étude de marché (2023–présent)**  
-  ➝ Analyse, visualisation et simplification des données pour la prise de décision.  
-- **Technicien de maintenance informatique (2023–présent)**  
-  ➝ Entretien, réparation et configuration des systèmes informatiques.  
-- **Stagiaire professionnel – Fondation Wafo (2020–2023)**  
-  ➝ Vérification de performance, installation et réparation hardware/software.  
-- **Références** : Attestations et devis disponibles sur demande.
+
+### **Data Analyst (Freelance/Consultant)** | *Cabinets d’étude de marché*
+*2023 – Présent*
+- Nettoyage et transformation des données d'enquêtes (Data Cleaning).
+- Création de visualisations pour rendre les rapports d'études lisibles par les décideurs.
+
+### **Technicien Support IT** | *Freelance*
+*2023 – Présent*
+- Maintenance préventive et curative des parcs informatiques.
+- Installation et configuration sécurisée des systèmes.
+
+### **Responsable Commercial & Team Lead** | *Delys Foods / Global Travel*
+- **Aspect Data :** Analyse des performances de vente de l'équipe et reporting hebdomadaire.
+- Développement de stratégies basées sur l'étude du marché et coordination des équipes terrain.
 
 ---
 
-## 🤝 Bénévolat
-- **Volontaire secouriste** lors de la marche sportive annuelle organisée à Douala.  
-  ➝ Encadrement, assistance au soin  et soutien logistique.
+## 🎓 Certifications & Formation
+
+* 🏆 **Business Analysis & Process Management** - Coursera (2025)
+* 🤖 **Prompt Engineering & IA** - Coursera (2025)
+* 🐧 **Administration Système Linux** - Coursera (2025)
+* 🎓 **DEUG Informatique (Système d'aide à la décision)** - Université de Douala (2024)
 
 ---
 
-## 🛠️ Compétences
-
-### 📊 Data
-- Collecte, nettoyage et transformation des données (Excel, Power BI, Python)  
-- Visualisation et reporting interactif  
-- Bases de données relationnelles et non relationnelles  
-- Business Analysis et Data Management  
-
-### 💻 Support IT
-- Maintenance et optimisation des systèmes informatiques  
-- Sécurité informatique et protection des données  
-- Notions de cybersécurité et normes ITIL (Cisco)  
-- Automatisation des tâches et support technique  
-
-### 🗣️ Communication
-- Coordination d’opérations terrain  
-- Rédaction et transmission de messages clairs  
-- Leadership et gestion de la communication interne  
+## 🤝 Engagement
+**Volontaire Secouriste** - Marche sportive de Douala
+*Gestion de crise, logistique et esprit d'équipe.*
 
 ---
-
-## 📫 Contact
-- **Email** : will.ngounou@gmail.com  
-- **LinkedIn** : [linkedin.com/in/will-ngounou-93599a242](https://www.linkedin.com/in/will-ngounou-93599a242)  
-- **GitHub** : [github.com/willngounou](#)  
-
----
+*Dernière mise à jour : DECEMBRE 2025 - Basé à Douala, Cameroun*
